@@ -93,7 +93,7 @@ def render(data, today):
     rng = random.Random(45)
     nova = (ROOT/'scripts/nova.svg').read_text()
     out = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
-<title>Anshita Dawar · {today.isoformat()} · {total} contributions · {active} active days · {flies} fireflies</title>
+<title>Anshita Dawar · {today.isoformat()} · {total} contributions · {active} active days · {flies} {'firefly' if flies == 1 else 'fireflies'}</title>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10122c"/><stop offset=".55" stop-color="#362955"/><stop offset=".8" stop-color="#775078"/><stop offset="1" stop-color="#11142d"/></linearGradient>
 <radialGradient id="halo"><stop stop-color="#fff9a4"/><stop offset="1" stop-color="#ffd576" stop-opacity="0"/></radialGradient>
